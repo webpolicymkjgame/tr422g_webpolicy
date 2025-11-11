@@ -41,9 +41,9 @@ function Header() {
 function HomePage() {
   const apps = [
     {
-      name: 'TR422G',
+      name: 'Cash Loan: EMI Loan Calculator',
       image: currency,
-      link: 'https://play.google.com/store/apps/details?id='
+      link: 'https://play.google.com/store/apps/details?id=com.autoloan.emi.loancalculator.investmentcalculator.finance'
     }
   ];
 
